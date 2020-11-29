@@ -11,4 +11,4 @@
     2. [Κατάλογος σετ ανοικτών δεδομένων COVID-19 για την Ελλάδα](#)
 1. ### Πρωτοβουλίες (εθνικό επίπεδο)
 1. ### Καλές πρακτικές
-    1. [Ανοικτά Δεδομένα σε άλλα κράτη - μέλη της Ε.Ε.](https://github.com/akritiko/covid19gr/wiki/6.i.-%CE%91%CE%BD%CE%BF%CE%B9%CE%BA%CF%84%CE%AC-%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CE%B1-%CF%83%CE%B5-%CE%AC%CE%BB%CE%BB%CE%B1-%CE%BA%CF%81%CE%AC%CF%84%CE%B7---%CE%BC%CE%AD%CE%BB%CE%B7-%CF%84%CE%B7%CF%82-%CE%95.%CE%95.)
+    1. [Ανοικτά Δεδομένα σε άλλα κράτη - μέλη της Ε.Ε.](https://github.com/akritiko/covid19gr/wiki/5.i.-%CE%91%CE%BD%CE%BF%CE%B9%CE%BA%CF%84%CE%AC-%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CE%B1-%CF%83%CE%B5-%CE%AC%CE%BB%CE%BB%CE%B1-%CE%BA%CF%81%CE%AC%CF%84%CE%B7---%CE%BC%CE%AD%CE%BB%CE%B7-%CF%84%CE%B7%CF%82-%CE%95.%CE%95.)
