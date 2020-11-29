@@ -4,3 +4,4 @@
 1. ### [Διαθέσιμα ανοικτά δεδομένα COVID-19](https://github.com/akritiko/covid19gr/wiki/4.-%CE%94%CE%B9%CE%B1%CE%B8%CE%AD%CF%83%CE%B9%CE%BC%CE%B1-%CE%B1%CE%BD%CE%BF%CE%B9%CE%BA%CF%84%CE%AC-%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CE%B1-COVID-19)
 1. ### Πρωτοβουλίες (εθνικό επίπεδο)
 1. ### Καλές πρακτικές
+  - [Ανοικτά Δεδομένα σε άλλα κράτη - μέλη της Ε.Ε.](https://github.com/akritiko/covid19gr/wiki/1.1.-%CE%91%CE%BD%CE%BF%CE%B9%CE%BA%CF%84%CE%AC-%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CE%B1-%CF%83%CE%B5-%CE%AC%CE%BB%CE%BB%CE%B1-%CE%BA%CF%81%CE%AC%CF%84%CE%B7---%CE%BC%CE%AD%CE%BB%CE%B7-%CF%84%CE%B7%CF%82-%CE%95.%CE%95.)
