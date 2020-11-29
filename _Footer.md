@@ -1,3 +1,3 @@
 __ΑΔΕΙΑ ΧΡΗΣΗΣ__
 
-Το αποθετήριο COVID19gr είναι διαθέσιμο κάτω από άδεια [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.el)
+Το περιεχόμενο του αποθετηρίου COVID19gr, εκτός αν αναφέρεται ρητά κάτι διαφορετικό σε κάποιο σημείο, είναι διαθέσιμο κάτω από άδεια [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.el). 
