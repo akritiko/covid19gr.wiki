@@ -10,5 +10,7 @@
     1. [Πίνακας αντιστοίχισης επιθυμητών μετρήσεων με σετ δεδομένων](https://github.com/akritiko/covid19gr/wiki/3.ii.-%CE%94%CE%B9%CE%B1%CE%B8%CE%AD%CF%83%CE%B9%CE%BC%CE%B1-%CE%B1%CE%BD%CE%BF%CE%B9%CE%BA%CF%84%CE%AC-%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CE%B1-COVID-19-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B7%CE%BD-%CE%95%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1)
     1. [Κατάλογος σετ ανοικτών δεδομένων COVID-19 για την Ελλάδα](#)
 1. ### Πρωτοβουλίες (εθνικό επίπεδο)
+    1. [Σετ δεδομένων](https://github.com/akritiko/covid19gr/wiki/4.i.-%CE%A3%CE%B5%CF%84-%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CF%89%CE%BD)
+    1. [Dashboards](https://github.com/akritiko/covid19gr/wiki/4.ii.-Dashboards)
 1. ### Καλές πρακτικές
     1. [Ανοικτά Δεδομένα σε άλλα κράτη - μέλη της Ε.Ε.](https://github.com/akritiko/covid19gr/wiki/5.i.-%CE%91%CE%BD%CE%BF%CE%B9%CE%BA%CF%84%CE%AC-%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%AD%CE%BD%CE%B1-%CF%83%CE%B5-%CE%AC%CE%BB%CE%BB%CE%B1-%CE%BA%CF%81%CE%AC%CF%84%CE%B7---%CE%BC%CE%AD%CE%BB%CE%B7-%CF%84%CE%B7%CF%82-%CE%95.%CE%95.)
